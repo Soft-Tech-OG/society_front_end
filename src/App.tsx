@@ -1,11 +1,5 @@
-import AppLayout from "./components/layout/AppLayout";
-
 function App() {
-  return (
-    <AppLayout>
-      <></>
-    </AppLayout>
-  );
+  return <></>;
 }
 
 export default App;
