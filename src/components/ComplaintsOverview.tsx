@@ -1,4 +1,4 @@
-import { Box, Paper, Typography, LinearProgress, Button } from "@mui/material";
+import { Box, Paper, Typography, Button } from "@mui/material";
 import { AlertCircle, Clock, CheckCircle2 } from "lucide-react";
 
 const complaints = [

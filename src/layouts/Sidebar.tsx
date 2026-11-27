@@ -6,8 +6,6 @@ import {
   ListItemButton,
   ListItemIcon,
   ListItemText,
-  Select,
-  MenuItem,
   IconButton,
 } from "@mui/material";
 import {
@@ -22,7 +20,6 @@ import {
   ShieldCheck,
   CalendarDays,
   Settings,
-  ChevronDown,
   X,
   FileText,
   UserRound,
@@ -32,7 +29,6 @@ import {
   UserCog,
 } from "lucide-react";
 import { NavLink, useLocation } from "react-router-dom";
-import { useState } from "react";
 
 const navigation = [
   {
@@ -97,7 +93,6 @@ interface SidebarProps {
 
 function Sidebar({ collapsed, mobileOpen, onClose }: SidebarProps) {
   const location = useLocation();
-  const [society, setSociety] = useState("green-valley");
 
   const content = (
     <Box

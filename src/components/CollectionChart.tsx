@@ -19,8 +19,6 @@ const data = [
   { month: "Nov", income: 960000, expenses: 530000 },
 ];
 
-const formatCurrency = (value: number) => `₹${(value / 100000).toFixed(1)}L`;
-
 function CollectionChart() {
   return (
     <Paper variant="outlined" sx={{ p: 2.5, height: "100%" }}>
