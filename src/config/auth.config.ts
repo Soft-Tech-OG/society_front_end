@@ -8,9 +8,11 @@ export const societyAuthConfig: AuthConfig = {
     title: "Welcome to SocietyOS",
     description:
       "Manage your residential community with a simpler, smarter experience.",
-    primaryColor: "#239c47",
+    primaryColor: "#558668",
   },
-
+  api: {
+    baseUrl: "https://api.societyos.com",
+  },
   features: {
     login: true,
     signup: true,

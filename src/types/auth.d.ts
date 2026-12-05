@@ -10,6 +10,9 @@ declare module "auth/AuthRoutes" {
       description: string;
       primaryColor: string;
     };
+    api?: {
+      baseUrl: string;
+    };
 
     features?: {
       login?: boolean;
